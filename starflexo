@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Star Engineering Corporation | Flexo Printing Machine</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #004080;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h1, h2 {
+      color: #004080;
+    }
+    .product-image {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .button {
+      display: inline-block;
+      background: #007bff;
+      color: #fff;
+      padding: 10px 20px;
+      text-decoration: none;
+      margin-top: 20px;
+      border-radius: 5px;
+    }
+    footer {
+      background: #00264d;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Star Engineering Corporation</h1>
+    <p>Manufacturer of High-Quality Flexo Printing Machines</p>
+  </header>
+
+  <section>
+    <h2>Our Product: Flexo Printing Machine</h2>
+    <img src="your-machine-image.jpg" alt="Flexo Printing Machine" class="product-image"/>
+    <p>
+      Our double-colour Flexo Printing Machine is ideal for printing on paper bags, corrugated sheets, and non-woven bags.
+      Built with durable materials and precision engineering, it ensures high-speed, efficient, and high-quality printing.
+    </p>
+    <ul>
+      <li>High-speed performance</li>
+      <li>Accurate registration system</li>
+      <li>Low maintenance & energy-efficient</li>
+      <li>Available in multiple sizes and models</li>
+    </ul>
+    <a href="mailto:starenggcorp5@gmail.com" class="button">Request a Quotation</a>
+  </section>
+
+  <section>
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong> 95A, Focal Point, Amritsar – 143001, Punjab, India</p>
+    <p><strong>Email:</strong> <a href="mailto:starenggcorp5@gmail.com">starenggcorp5@gmail.com</a></p>
+    <p><strong>Phone:</strong> <a href="tel:+919501001595">+91 9501001595</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Star Engineering Corporation. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
